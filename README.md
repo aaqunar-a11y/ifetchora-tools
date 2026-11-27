@@ -23,6 +23,7 @@ Everything is MIT licensed.
 | **Unix Timestamp** | Convert Unix timestamps to dates and back, in your browser. | 2204 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/unix-timestamp/) | [https://ifetchora.com/tools/unix-timestamp/](https://ifetchora.com/tools/unix-timestamp/) |
 | **Url Query Builder** | Build and encode URL query strings visually, no server involved. | 2407 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/url-query-builder/) | [https://ifetchora.com/tools/url-query-builder/](https://ifetchora.com/tools/url-query-builder/) |
 | **Word Counter** | Count words, characters, sentences and reading time in pasted text, offline. | 2285 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/word-counter/) | [https://ifetchora.com/tools/word-counter/](https://ifetchora.com/tools/word-counter/) |
+| **Line Counter** | Does one thing well: line counter. Runs offline in your browser, no account or API. | 2364 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/line-counter/) | [https://ifetchora.com/tools/line-counter/](https://ifetchora.com/tools/line-counter/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
