@@ -26,6 +26,7 @@ Everything is MIT licensed.
 | **Line Counter** | Does one thing well: line counter. Runs offline in your browser, no account or API. | 2364 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/line-counter/) | [https://ifetchora.com/tools/line-counter/](https://ifetchora.com/tools/line-counter/) |
 | **Case Converter** | Does one thing well: case converter. Runs offline in your browser, no account or API. | 2661 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/case-converter/) | [https://ifetchora.com/tools/case-converter/](https://ifetchora.com/tools/case-converter/) |
 | **Url Encoder** | Does one thing well: url encoder. Runs offline in your browser, no account or API. | 2310 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/url-encoder/) | [https://ifetchora.com/tools/url-encoder/](https://ifetchora.com/tools/url-encoder/) |
+| **Number Base Converter** | Does one thing well: number base converter. Runs offline in your browser, no account or API. | 2439 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/number-base-converter/) | [https://ifetchora.com/tools/number-base-converter/](https://ifetchora.com/tools/number-base-converter/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
