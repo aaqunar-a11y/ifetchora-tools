@@ -28,6 +28,7 @@ Everything is MIT licensed.
 | **Url Encoder** | Does one thing well: url encoder. Runs offline in your browser, no account or API. | 2310 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/url-encoder/) | [https://ifetchora.com/tools/url-encoder/](https://ifetchora.com/tools/url-encoder/) |
 | **Number Base Converter** | Does one thing well: number base converter. Runs offline in your browser, no account or API. | 2439 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/number-base-converter/) | [https://ifetchora.com/tools/number-base-converter/](https://ifetchora.com/tools/number-base-converter/) |
 | **Percentage Of** | Does one thing well: percentage of. Runs offline in your browser, no account or API. | 2560 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/percentage-of/) | [https://ifetchora.com/tools/percentage-of/](https://ifetchora.com/tools/percentage-of/) |
+| **Text Reverse** | Does one thing well: text reverse. Runs offline in your browser, no account or API. | 2126 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/text-reverse/) | [https://ifetchora.com/tools/text-reverse/](https://ifetchora.com/tools/text-reverse/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
