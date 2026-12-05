@@ -32,6 +32,7 @@ Everything is MIT licensed.
 | **Whitespace Cleaner** | Does one thing well: whitespace cleaner. Runs offline in your browser, no account or API. | 2183 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/whitespace-cleaner/) | [https://ifetchora.com/tools/whitespace-cleaner/](https://ifetchora.com/tools/whitespace-cleaner/) |
 | **Uuid Generator** | Does one thing well: uuid generator. Runs offline in your browser, no account or API. | 2467 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/uuid-generator/) | [https://ifetchora.com/tools/uuid-generator/](https://ifetchora.com/tools/uuid-generator/) |
 | **Rgb Hex Converter** | Does one thing well: rgb hex converter. Runs offline in your browser, no account or API. | 3168 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/rgb-hex-converter/) | [https://ifetchora.com/tools/rgb-hex-converter/](https://ifetchora.com/tools/rgb-hex-converter/) |
+| **Sort Lines** | Does one thing well: sort lines. Runs offline in your browser, no account or API. | 2337 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/sort-lines/) | [https://ifetchora.com/tools/sort-lines/](https://ifetchora.com/tools/sort-lines/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
