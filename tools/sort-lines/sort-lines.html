@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Line Sorter — Free Browser Tool | ifetchora.com</title>
+<meta name="description" content="Sort lines alphabetically, reverse or remove duplicates, all offline.">
+<link rel="canonical" href="https://github.com/aaqunar-a11y/ifetchora-tools/blob/main/sort-lines/index.html">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d24;--mut:#5c6470;--line:#e3e6eb;--accent:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 60px}h1{font-size:24px;margin:0 0 6px}
+.sub{color:var(--mut);margin-bottom:24px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:16px 0}
+textarea,input,button{font:inherit}textarea{width:100%;min-height:120px;padding:12px;border:1px solid var(--line);border-radius:8px}
+button{background:var(--accent);color:#fff;border:0;padding:10px 18px;border-radius:8px;cursor:pointer;margin:8px 8px 8px 0}
+.out{background:#f1f4f9;padding:12px;border-radius:8px;white-space:pre-wrap;word-break:break-all;min-height:40px}
+.foot{color:var(--mut);font-size:13px;margin-top:24px}a{color:var(--accent)}
+</style></head><body><div class="wrap">
+<h1>Line Sorter</h1><p class="sub">Sort lines alphabetically, reverse or remove duplicates, all offline. <b>No data leaves your browser.</b></p>
+<div class="card">
+<label>Paste lines:</label><textarea id="t" placeholder="one per line"></textarea><br><button onclick="s(0)">A → Z</button><button onclick="s(1)">Z → A</button><button onclick="s(2)">Unique</button><div class="out" id="out">Waiting…</div>
+</div>
+<p class="foot">Part of <a href="https://ifetchora.com/">ifetchora.com</a> — cloud download guides & free browser tools.
+<b>Free</b> and open source · <a href="https://github.com/aaqunar-a11y/ifetchora-tools">source on GitHub</a>.</p>
+</div><script>function s(m){let a=document.getElementById('t').value.split(/\r?\n/).filter(x=>x.length);if(m===0)a.sort((x,y)=>x.localeCompare(y));else if(m===1)a.sort((x,y)=>y.localeCompare(x));else a=[...new Set(a)];document.getElementById('out').textContent=a.join('\n');}</script></body></html>
