@@ -34,6 +34,7 @@ Everything is MIT licensed.
 | **Rgb Hex Converter** | Does one thing well: rgb hex converter. Runs offline in your browser, no account or API. | 3168 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/rgb-hex-converter/) | [https://ifetchora.com/tools/rgb-hex-converter/](https://ifetchora.com/tools/rgb-hex-converter/) |
 | **Sort Lines** | Does one thing well: sort lines. Runs offline in your browser, no account or API. | 2337 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/sort-lines/) | [https://ifetchora.com/tools/sort-lines/](https://ifetchora.com/tools/sort-lines/) |
 | **Text Stats** | Does one thing well: text stats. Runs offline in your browser, no account or API. | 2400 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/text-stats/) | [https://ifetchora.com/tools/text-stats/](https://ifetchora.com/tools/text-stats/) |
+| **Date Difference** | Does one thing well: date difference. Runs offline in your browser, no account or API. | 2559 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/date-difference/) | [https://ifetchora.com/tools/date-difference/](https://ifetchora.com/tools/date-difference/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
