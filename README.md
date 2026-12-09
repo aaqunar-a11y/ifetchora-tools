@@ -36,6 +36,7 @@ Everything is MIT licensed.
 | **Text Stats** | Does one thing well: text stats. Runs offline in your browser, no account or API. | 2400 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/text-stats/) | [https://ifetchora.com/tools/text-stats/](https://ifetchora.com/tools/text-stats/) |
 | **Date Difference** | Does one thing well: date difference. Runs offline in your browser, no account or API. | 2559 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/date-difference/) | [https://ifetchora.com/tools/date-difference/](https://ifetchora.com/tools/date-difference/) |
 | **Slug Generator** | Does one thing well: slug generator. Runs offline in your browser, no account or API. | 2264 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/slug-generator/) | [https://ifetchora.com/tools/slug-generator/](https://ifetchora.com/tools/slug-generator/) |
+| **Csv To Json** | Does one thing well: csv to json. Runs offline in your browser, no account or API. | 2766 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/csv-to-json/) | [https://ifetchora.com/tools/csv-to-json/](https://ifetchora.com/tools/csv-to-json/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
