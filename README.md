@@ -39,6 +39,7 @@ Everything is MIT licensed.
 | **Csv To Json** | Does one thing well: csv to json. Runs offline in your browser, no account or API. | 2766 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/csv-to-json/) | [https://ifetchora.com/tools/csv-to-json/](https://ifetchora.com/tools/csv-to-json/) |
 | **Html Escape** | Does one thing well: html escape. Runs offline in your browser, no account or API. | 2449 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/html-escape/) | [https://ifetchora.com/tools/html-escape/](https://ifetchora.com/tools/html-escape/) |
 | **Url Parser** | Does one thing well: url parser. Runs offline in your browser, no account or API. | 2482 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/url-parser/) | [https://ifetchora.com/tools/url-parser/](https://ifetchora.com/tools/url-parser/) |
+| **Shuffle Lines** | Does one thing well: shuffle lines. Runs offline in your browser, no account or API. | 2423 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/shuffle-lines/) | [https://ifetchora.com/tools/shuffle-lines/](https://ifetchora.com/tools/shuffle-lines/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
