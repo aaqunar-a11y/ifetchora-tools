@@ -41,6 +41,7 @@ Everything is MIT licensed.
 | **Url Parser** | Does one thing well: url parser. Runs offline in your browser, no account or API. | 2482 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/url-parser/) | [https://ifetchora.com/tools/url-parser/](https://ifetchora.com/tools/url-parser/) |
 | **Shuffle Lines** | Does one thing well: shuffle lines. Runs offline in your browser, no account or API. | 2423 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/shuffle-lines/) | [https://ifetchora.com/tools/shuffle-lines/](https://ifetchora.com/tools/shuffle-lines/) |
 | **Tip Calculator** | Does one thing well: tip calculator. Runs offline in your browser, no account or API. | 2893 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/tip-calculator/) | [https://ifetchora.com/tools/tip-calculator/](https://ifetchora.com/tools/tip-calculator/) |
+| **Temperature Converter** | Does one thing well: temperature converter. Runs offline in your browser, no account or API. | 2380 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/temperature-converter/) | [https://ifetchora.com/tools/temperature-converter/](https://ifetchora.com/tools/temperature-converter/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
