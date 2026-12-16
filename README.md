@@ -43,6 +43,7 @@ Everything is MIT licensed.
 | **Tip Calculator** | Does one thing well: tip calculator. Runs offline in your browser, no account or API. | 2893 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/tip-calculator/) | [https://ifetchora.com/tools/tip-calculator/](https://ifetchora.com/tools/tip-calculator/) |
 | **Temperature Converter** | Does one thing well: temperature converter. Runs offline in your browser, no account or API. | 2380 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/temperature-converter/) | [https://ifetchora.com/tools/temperature-converter/](https://ifetchora.com/tools/temperature-converter/) |
 | **Text To Morse** | Does one thing well: text to morse. Runs offline in your browser, no account or API. | 2625 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/text-to-morse/) | [https://ifetchora.com/tools/text-to-morse/](https://ifetchora.com/tools/text-to-morse/) |
+| **Random Number Generator** | Does one thing well: random number generator. Runs offline in your browser, no account or API. | 2738 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/random-number-generator/) | [https://ifetchora.com/tools/random-number-generator/](https://ifetchora.com/tools/random-number-generator/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
