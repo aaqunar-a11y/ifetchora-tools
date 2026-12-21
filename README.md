@@ -48,6 +48,7 @@ Everything is MIT licensed.
 | **Remove Empty Lines** | Does one thing well: remove empty lines. Runs offline in your browser, no account or API. | 2191 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/remove-empty-lines/) | [https://ifetchora.com/tools/remove-empty-lines/](https://ifetchora.com/tools/remove-empty-lines/) |
 | **Json To Csv** | Does one thing well: json to csv. Runs offline in your browser, no account or API. | 2621 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/json-to-csv/) | [https://ifetchora.com/tools/json-to-csv/](https://ifetchora.com/tools/json-to-csv/) |
 | **Roman Numeral Converter** | Does one thing well: roman numeral converter. Runs offline in your browser, no account or API. | 3094 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/roman-numeral-converter/) | [https://ifetchora.com/tools/roman-numeral-converter/](https://ifetchora.com/tools/roman-numeral-converter/) |
+| **Word Frequency** | Does one thing well: word frequency. Runs offline in your browser, no account or API. | 2370 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/word-frequency/) | [https://ifetchora.com/tools/word-frequency/](https://ifetchora.com/tools/word-frequency/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
