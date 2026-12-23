@@ -50,6 +50,7 @@ Everything is MIT licensed.
 | **Roman Numeral Converter** | Does one thing well: roman numeral converter. Runs offline in your browser, no account or API. | 3094 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/roman-numeral-converter/) | [https://ifetchora.com/tools/roman-numeral-converter/](https://ifetchora.com/tools/roman-numeral-converter/) |
 | **Word Frequency** | Does one thing well: word frequency. Runs offline in your browser, no account or API. | 2370 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/word-frequency/) | [https://ifetchora.com/tools/word-frequency/](https://ifetchora.com/tools/word-frequency/) |
 | **Regex Tester** | Does one thing well: regex tester. Runs offline in your browser, no account or API. | 2697 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/regex-tester/) | [https://ifetchora.com/tools/regex-tester/](https://ifetchora.com/tools/regex-tester/) |
+| **Prime Checker** | Does one thing well: prime checker. Runs offline in your browser, no account or API. | 2525 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/prime-checker/) | [https://ifetchora.com/tools/prime-checker/](https://ifetchora.com/tools/prime-checker/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
