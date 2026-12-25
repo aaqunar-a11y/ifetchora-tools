@@ -52,6 +52,7 @@ Everything is MIT licensed.
 | **Regex Tester** | Does one thing well: regex tester. Runs offline in your browser, no account or API. | 2697 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/regex-tester/) | [https://ifetchora.com/tools/regex-tester/](https://ifetchora.com/tools/regex-tester/) |
 | **Prime Checker** | Does one thing well: prime checker. Runs offline in your browser, no account or API. | 2525 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/prime-checker/) | [https://ifetchora.com/tools/prime-checker/](https://ifetchora.com/tools/prime-checker/) |
 | **Gcd Lcm Calculator** | Does one thing well: gcd lcm calculator. Runs offline in your browser, no account or API. | 2643 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/gcd-lcm-calculator/) | [https://ifetchora.com/tools/gcd-lcm-calculator/](https://ifetchora.com/tools/gcd-lcm-calculator/) |
+| **Palindrome Checker** | Does one thing well: palindrome checker. Runs offline in your browser, no account or API. | 2256 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/palindrome-checker/) | [https://ifetchora.com/tools/palindrome-checker/](https://ifetchora.com/tools/palindrome-checker/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
