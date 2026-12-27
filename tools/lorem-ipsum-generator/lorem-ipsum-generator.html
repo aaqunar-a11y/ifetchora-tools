@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lorem Ipsum Generator — Free Browser Tool | ifetchora.com</title>
+<meta name="description" content="Generate placeholder paragraphs of lorem ipsum text, offline.">
+<link rel="canonical" href="https://ifetchora.com/tools/lorem-ipsum-generator/">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d24;--mut:#5c6470;--line:#e3e6eb;--accent:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 60px}h1{font-size:24px;margin:0 0 6px}
+.sub{color:var(--mut);margin-bottom:24px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:16px 0}
+textarea,input,button{font:inherit}textarea{width:100%;min-height:120px;padding:12px;border:1px solid var(--line);border-radius:8px}
+button{background:var(--accent);color:#fff;border:0;padding:10px 18px;border-radius:8px;cursor:pointer;margin:8px 8px 8px 0}
+.out{background:#f1f4f9;padding:12px;border-radius:8px;white-space:pre-wrap;word-break:break-all;min-height:40px}
+.foot{color:var(--mut);font-size:13px;margin-top:24px}a{color:var(--accent)}
+</style></head><body><div class="wrap">
+<h1>Lorem Ipsum Generator</h1><p class="sub">Generate placeholder paragraphs of lorem ipsum text, offline. <b>No data leaves your browser.</b></p>
+<div class="card">
+<label>Paragraphs:</label><input id="n" type="number" value="2" min="1" max="20" style="padding:8px;margin:8px"><br><button onclick="run()">Generate</button><div class="out" id="out">Waiting…</div>
+</div>
+<p class="foot">Part of <a href="https://ifetchora.com/">ifetchora.com</a> — cloud download guides & free browser tools.
+<b>Free</b> and open source · <a href="https://github.com/aaqunar-a11y/ifetchora-tools">source on GitHub</a>.</p>
+</div><script>const W='lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat'.split(' ');function run(){const n=Math.max(1,Math.min(20,parseInt(document.getElementById('n').value,10)||1));const out=[];for(let p=0;p<n;p++){const ss=[];for(let j=0;j<5;j++){const len=6+Math.floor(Math.random()*8);const w=[];for(let k=0;k<len;k++)w.push(W[Math.floor(Math.random()*W.length)]);w[0]=w[0][0].toUpperCase()+w[0].slice(1);ss.push(w.join(' ')+'.')}out.push(ss.join(' '))}document.getElementById('out').textContent=out.join('\n\n');}</script></body></html>
