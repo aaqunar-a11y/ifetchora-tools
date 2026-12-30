@@ -57,6 +57,7 @@ Everything is MIT licensed.
 | **Lorem Ipsum Generator** | Does one thing well: lorem ipsum generator. Runs offline in your browser, no account or API. | 2683 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/lorem-ipsum-generator/) | [https://ifetchora.com/tools/lorem-ipsum-generator/](https://ifetchora.com/tools/lorem-ipsum-generator/) |
 | **Duplicate Line Remover** | Does one thing well: duplicate line remover. Runs offline in your browser, no account or API. | 2330 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/duplicate-line-remover/) | [https://ifetchora.com/tools/duplicate-line-remover/](https://ifetchora.com/tools/duplicate-line-remover/) |
 | **Find And Replace** | Does one thing well: find and replace. Runs offline in your browser, no account or API. | 2582 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/find-and-replace/) | [https://ifetchora.com/tools/find-and-replace/](https://ifetchora.com/tools/find-and-replace/) |
+| **Number Formatter** | Does one thing well: number formatter. Runs offline in your browser, no account or API. | 2475 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/number-formatter/) | [https://ifetchora.com/tools/number-formatter/](https://ifetchora.com/tools/number-formatter/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
