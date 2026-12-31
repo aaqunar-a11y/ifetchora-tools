@@ -58,6 +58,7 @@ Everything is MIT licensed.
 | **Duplicate Line Remover** | Does one thing well: duplicate line remover. Runs offline in your browser, no account or API. | 2330 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/duplicate-line-remover/) | [https://ifetchora.com/tools/duplicate-line-remover/](https://ifetchora.com/tools/duplicate-line-remover/) |
 | **Find And Replace** | Does one thing well: find and replace. Runs offline in your browser, no account or API. | 2582 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/find-and-replace/) | [https://ifetchora.com/tools/find-and-replace/](https://ifetchora.com/tools/find-and-replace/) |
 | **Number Formatter** | Does one thing well: number formatter. Runs offline in your browser, no account or API. | 2475 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/number-formatter/) | [https://ifetchora.com/tools/number-formatter/](https://ifetchora.com/tools/number-formatter/) |
+| **Aspect Ratio Calculator** | Does one thing well: aspect ratio calculator. Runs offline in your browser, no account or API. | 2937 bytes | yes | [source](https://github.com/aaqunar-a11y/ifetchora-tools/tree/main/tools/aspect-ratio-calculator/) | [https://ifetchora.com/tools/aspect-ratio-calculator/](https://ifetchora.com/tools/aspect-ratio-calculator/) |
 
 Each tool also has a short explanation of the problem it solves and a how-to page for
 the manual route:
